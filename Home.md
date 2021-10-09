@@ -6,7 +6,7 @@ There are multiple languages available: _en,de,fr,ru,tr_
 It can be downloaded here: [Spigot ItemEffects](https://www.spigotmc.org/resources/item-effects.91208/)
 <br><br>
 
-* Getting started
+* [Getting Started](https://github.com/hexle-at/ItemEffects/wiki/Getting-Started)
 * Commands
 * Permissions
 * Features
