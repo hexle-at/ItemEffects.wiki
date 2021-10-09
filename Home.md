@@ -1,6 +1,6 @@
 # Welcome to the ItemEffects wiki!
 
-## In this wiki, all the important commands and information can be found!
+In this wiki, all the important commands and information can be found!
 
 The plugin is available in all versions: _1.8.x - 1.17.x_  
 There are multiple languages available: _en,de,fr,ru,tr_
