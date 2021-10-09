@@ -1,5 +1,3 @@
-# Welcome to the ItemEffects wiki!
-
 In this wiki, all the important commands and information can be found!
 
 The plugin is available in all versions: _1.8.x - 1.17.x_  
