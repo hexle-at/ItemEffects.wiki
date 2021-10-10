@@ -1,6 +1,6 @@
 This is an interesting part, not just for other developers!
 
-_We don't really have an api, but there is a great solution for this!_
+_We don't really have an api, but there is a great solution instead!_
 <br>
 <br>
 Is is possible to create items with effects with a command:  
