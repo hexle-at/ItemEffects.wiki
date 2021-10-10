@@ -1,3 +1,5 @@
+# General
+
 * [Gettings Started](https://github.com/hexle-at/ItemEffects/wiki/Getting-Started)
 * [Commands](https://github.com/hexle-at/ItemEffects/wiki/Commands)
 * [Permissions](https://github.com/hexle-at/ItemEffects/wiki/Permissions)
