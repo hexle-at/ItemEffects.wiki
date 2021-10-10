@@ -13,5 +13,9 @@ It can be downloaded here: [Spigot ItemEffects](https://www.spigotmc.org/resourc
 * [API](https://github.com/hexle-at/ItemEffects/wiki/API)
 * [config.yml](https://github.com/hexle-at/ItemEffects/wiki/config)
 
-
+<br>
 VERSION: 1.0.6
+<br>
+<br>
+You need help, or have any suggestions?  
+Join our discord: [Hexle](https://dc.hexle.at)
