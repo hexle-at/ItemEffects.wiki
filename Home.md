@@ -7,7 +7,7 @@ It can be downloaded here: [Spigot ItemEffects](https://www.spigotmc.org/resourc
 <br><br>
 
 * [Getting Started](https://github.com/hexle-at/ItemEffects/wiki/Getting-Started)
-* Commands
+* [Commands](https://github.com/hexle-at/ItemEffects/wiki/Commands)
 * Permissions
 * Features
 * API
