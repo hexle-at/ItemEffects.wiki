@@ -9,6 +9,6 @@ The item just needs some criterias!
 1. As you can see in this example, the _first_ line is: `§6Effects:`  
 The second line contains `§e-glowing ~1`  
 So the colorcode and the formatting is important! (Colors: gold, yellow, yellow...)
-<br> ![Picture 0](https://hexle.at/development/hexle/wikiimages/itemeffects0.PNG)
+<br> ![Picture 0](https://hexle.at/development/hexle/wikiimages/itemeffectsA.PNG)
 
 2. In this example there is another effect a line above, this effect will be IGNORED<br> ![Picture 1](https://hexle.at/development/hexle/wikiimages/itemeffects1.PNG)
