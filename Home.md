@@ -17,5 +17,7 @@ It can be downloaded here: [Spigot ItemEffects](https://www.spigotmc.org/resourc
 VERSION: 1.0.6
 <br>
 <br>
-You need help, or have any suggestions?  
+
+You need help, or have any suggestions?
+
 Join our discord: [Hexle](https://dc.hexle.at)
