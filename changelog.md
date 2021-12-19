@@ -5,7 +5,6 @@ Version 1.0.8 - 1.18 Update
 > + Bugfix: Now showing the correct effect strength on the item
 > -> (Probably you have to set up some items again!)​
 > + Added a missing effect type: invisibility
-
 > What is planned? (v1.1.0)
 > -> hiding the effects on the item (Progress: 80-90%)
 > -> the itemeffecter (Progress: 40%)
@@ -16,7 +15,6 @@ Version 1.0.7
 > + Roman numerals: I,II,...,VX (1-15)
 > + Wiki: ItemEffects
 > + some changes in the config.yml
-
 > What's planned? (v.1.1.0)
 > -> hiding the effects on the item
 > -> the itemeffecter
