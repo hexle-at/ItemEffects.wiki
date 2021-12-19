@@ -1,7 +1,7 @@
 In this wiki, all the important commands and information can be found!
 
-The plugin is available in all versions: _1.8.x - 1.17.x_  
-There are multiple languages available: _en,de,fr,ru,tr_
+The plugin is available in all versions: _1.8.x - 1.18.x_  
+There are multiple languages available: _en,de,fr,ru,tr,your own translation_
 
 It can be downloaded here: [Spigot ItemEffects](https://www.spigotmc.org/resources/item-effects.91208/)
 <br><br>
@@ -14,7 +14,7 @@ It can be downloaded here: [Spigot ItemEffects](https://www.spigotmc.org/resourc
 * [config.yml](https://github.com/hexle-at/ItemEffects/wiki/config)
 
 <br>
-VERSION: 1.0.7
+VERSION: 1.0.8
 <br>
 <br>
 
