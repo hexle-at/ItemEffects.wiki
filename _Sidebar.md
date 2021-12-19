@@ -6,3 +6,4 @@
 * [Features](https://github.com/hexle-at/ItemEffects/wiki/Features)
 * [API](https://github.com/hexle-at/ItemEffects/wiki/API)
 * [config.yml](https://github.com/hexle-at/ItemEffects/wiki/config)
+* [Changelog](https://github.com/hexle-at/ItemEffects/wiki/changelog)
