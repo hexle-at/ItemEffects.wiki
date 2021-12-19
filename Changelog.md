@@ -1,5 +1,3 @@
-Changelog:
-
 Version 1.0.8 - 1.18 Update
 > + 1.18 Support
 > + Bugfix: Now showing the correct effect strength on the item
