@@ -6,4 +6,4 @@
 * info - Shows the plugin info + version.
 
 
-/itemeffecter ... Coming soon! Planned with version _1.0.8_
+/itemeffecter ... Coming soon! Planned with version _1.1.0_
