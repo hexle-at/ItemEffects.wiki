@@ -1,0 +1,44 @@
+Changelog:
+
+Version 1.0.8 - 1.18 Update
+> + 1.18 Support
+> + Bugfix: Now showing the correct effect strength on the item
+> -> (Probably you have to set up some items again!)​
+> + Added a missing effect type: invisibility
+
+> What is planned? (v1.1.0)
+> -> hiding the effects on the item (Progress: 80-90%)
+> -> the itemeffecter (Progress: 40%)
+
+
+Version 1.0.7
+> + Bugfix: The effect was +1 -> this has been corrected
+> + Roman numerals: I,II,...,VX (1-15)
+> + Wiki: ItemEffects
+> + some changes in the config.yml
+
+> What's planned? (v.1.1.0)
+> -> hiding the effects on the item
+> -> the itemeffecter
+
+
+Version 1.0.6 - Language-Update
+> + When an effect is applied to the item it will be translated to the current language, which can be changed in the config.yml
+> + It is possible to have multiple languages on the same item
+> + The plugin does NOT translate effects, which are already applied
+
+
+Version 1.0.5 - 1.17 Update
+> + 1.17 support
+> + bug fixes
+> + Alpha-Test: /itemeffecter - not published yet
+
+
+Version 1.0.4
+> +Language added: turkish (tr in the config file)
+> +Update-Checker problem with lower versions fixed
+
+
+Version 1.0.2
+> + Problem with main and off hand fixed.
+> + Spigot-Updater information in console added.
