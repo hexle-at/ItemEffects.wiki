@@ -1,3 +1,15 @@
+Version 1.0.8-2 - Bugfix + Feature
+> + Items that were swapped from the off-hand into any type of inventory were not dealt with properly.
+> + New Commands: /itemeffects store/load/list/delete ...
+> + Store custom items!
+> -> Load these items to any player via console or a ingame command
+> + You find more details in this wiki: [Features](https://github.com/hexle-at/ItemEffects/wiki/Features) [Commands](https://github.com/hexle-at/ItemEffects/wiki/Commands)
+
+
+Version 1.0.8-1 - Bugfix
+> + When a player opened an inventory the effect did not had the right amplifier. This is now fixed! Thanks for reporting this bug!
+
+
 Version 1.0.8 - 1.18 Update
 > + 1.18 Support
 > + Bugfix: Now showing the correct effect strength on the item
