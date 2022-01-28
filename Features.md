@@ -14,10 +14,10 @@ More info: [config.yml](https://github.com/hexle-at/ItemEffects/wiki/config)
 
 # Store items:
 
-This features was added in the version 1.0.8-2.
-You are able to store custom items and load them via a command to any player:
-/itemeffects load [NAME] [PLAYER]
-This is very useful if you have a shop plugin and want to sell prepared items.
+This features was added in the version 1.0.8-2.<br>
+You are able to store custom items and load them via a command to any player:<br>
+`/itemeffects load [NAME] [PLAYER]`
+This is very useful if you have a shop plugin and want to sell prepared items.<br>
 Nearly all shop plugins are able to execute a command when something is bought.
 <br>
 <br>
