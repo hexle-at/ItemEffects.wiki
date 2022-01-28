@@ -14,7 +14,7 @@ It can be downloaded here: [Spigot ItemEffects](https://www.spigotmc.org/resourc
 * [config.yml](https://github.com/hexle-at/ItemEffects/wiki/config)
 
 <br>
-VERSION: 1.0.8
+VERSION: 1.0.8-2
 <br>
 <br>
 
