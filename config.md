@@ -54,7 +54,7 @@ Set the extra hearts to normal health when opening a chest, some users voted for
 > REGENERATION: ["regeneration", "Regeneration", "régénération", "РЕГЕНЕРАЦИЯ", "rejenerasyon"]  
 > DAMAGE_RESISTANCE: ["resistance", "Resistenz", "résistance", "СОПРОТИВЛЕНИЕ", "direnç"]  
 > SATURATION: ["saturation", "Sättigung", "saturation", "НАСЫЩЕНИЕ", "doygunluk"]  
-> SLOW_FALLING: ["slow_falling", "Samfter_Fall", "chute_lente", "МЕДЛЕННОЕ_ПАДЕНИЕ", "yavaş_düşen"]  
+> SLOW_FALLING: ["slow_falling", "Sanfter_Fall", "chute_lente", "МЕДЛЕННОЕ_ПАДЕНИЕ", "yavaş_düşen"]  
 > SLOW: ["slowness", "Langsamkeit", "lenteur", "МЕДЛИТЕЛЬНОСТЬ", "yavaşlık"]  
 > INCREASE_DAMAGE: ["strength", "Stärke", "force", "СИЛА", "kuvvet"]  
 > WATER_BREATHING: ["water_breathing", "Unterwasseratmung", "water_respiration", "ПОДВОДНОЕ_ДЫХАНИЕ", "su_nefesi"]  
