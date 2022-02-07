@@ -22,4 +22,5 @@ VERSION: 1.0.8-2
 You need help, or have any suggestions?
 
 Join our discord: [Hexle](https://dc.hexle.at)
+<br>
 You can also open an issue if you find any bugs!
