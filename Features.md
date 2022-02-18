@@ -14,7 +14,7 @@ More info: [config.yml](https://github.com/hexle-at/ItemEffects/wiki/config)
 
 # Store items:
 
-This features was added in the version 1.0.8-2.<br>
+This feature was added in the version v1.0.8-2<br>
 You are able to store custom items and load them via a command to any player:<br>
 `/itemeffects load [NAME] [PLAYER]`<br>
 This is very useful if you have a shop plugin and want to sell prepared items.<br>
@@ -24,4 +24,6 @@ Nearly all shop plugins are able to execute a command when something is bought.
 
 # Hiding Effects:
 
-This features will be available with version _1.1.0_
+Fore more details check the commands!<br>
+Hiding effects allows you to hide the effect from the lore.<br>
+This feature was added in the version v1.0.9<br>
