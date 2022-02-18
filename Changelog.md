@@ -1,3 +1,15 @@
+Versoin 1.0.9 Features + Bugfixes
+> + Bugfix: Some little bugfixes that occured on clickevents.
+> + Performance: There are some improvements regarding how the effects were read and given to a player.
+> + Feature:
+> -> New Sub-Commands: <hide/hidden/hiddenEffects>
+> -> Hiding Effects: Effects can be hided! (NBTAPI by tr7zw [Link])
+> -> Config: The config is now updating fully automatically!
+> -> Metrics: We have included bstats.org to have some plugin stats.
+> -> Mobs: They are now also able to get the effects. (PickUp/Drop)
+
+
+
 Version 1.0.8-2 - Bugfix + Feature
 > + Items that were swapped from the off-hand into any type of inventory were not dealt with properly.
 > + New Commands: /itemeffects store/load/list/delete ...
