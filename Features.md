@@ -27,3 +27,9 @@ Nearly all shop plugins are able to execute a command when something is bought.
 Fore more details check the commands!<br>
 Hiding effects allows you to hide the effect from the lore.<br>
 This feature was added in the version v1.0.9<br>
+
+# Plugin Metrics - bstats.org:
+
+With the version v1.0.9 we have included the api from bstats.org.<br>
+This allows us to get some stats from our plugin.<br>
+We appreciate it if you do not disable bstats! Thanks!<br>
