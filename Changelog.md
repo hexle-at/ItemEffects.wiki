@@ -1,8 +1,18 @@
+Version 1.0-9-2 New Feature + 1.18.2 Support
+> + 1.18.2 Support
+> + New Feature:
+> /itemeffecter
+> -> Add effects onto an item via GUI
+> -> Just put an item and a potion into the inventory and enjoy it
+> -> Also working in survival mode
+> -> 1.8 is currently NOT supported, vote on our DC https://dc.hexle.at
+
+
 Versoin 1.0.9 Features + Bugfixes
 > + Bugfix: Some little bugfixes that occured on clickevents.
 > + Performance: There are some improvements regarding how the effects were read and given to a player.
 > + Feature:
-> -> New Sub-Commands: <hide/hidden/hiddenEffects>
+> -> New Sub-Commands: <hide/hidden/hiddenEffects> 
 > -> Hiding Effects: Effects can be hided! (NBTAPI by tr7zw [Link])
 > -> Config: The config is now updating fully automatically!
 > -> Metrics: We have included bstats.org to have some plugin stats.
