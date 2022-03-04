@@ -26,6 +26,14 @@ If the UpdateChecker is enabled=true or disabled=false.
 > If the plugin checks the armor
 ## resethealthonchest: false
 Set the extra hearts to normal health when opening a chest, some users voted for this feature.
+## enable-hidden-effects: true
+If hidden effects are enabled (NBT)
+## enable-mobs: false
+If mobs will get the effects too, when they pick up an item, with effects
+## itemeffecter: true
+If the itemeffecter is enabled
+## itemeffecter-settings: "choose"
+Wether the user can choose beetween hidden or visible effects or this is locked. If the itemeffecter is disabled, this has no effect.
 ## Effect-Translations:
 **Order of the language: ["en", "de", "fr", "ru", "tr"]**
 > CONFUSION: ["nausea","Übelkeit", "nausées", "ТОШНОТА",  "mide_bulantısı"]  
