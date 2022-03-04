@@ -12,7 +12,7 @@ More info: [config.yml](https://github.com/hexle-at/ItemEffects/wiki/config)
 <br>
 <br>
 
-# Store items:
+# Store items: (v1.0.8-2)
 
 This feature was added in the version v1.0.8-2<br>
 You are able to store custom items and load them via a command to any player:<br>
@@ -22,13 +22,24 @@ Nearly all shop plugins are able to execute a command when something is bought.
 <br>
 <br>
 
-# Hiding Effects:
+# Hiding Effects: (v1.0.9)
 
 Fore more details check the commands!<br>
 Hiding effects allows you to hide the effect from the lore.<br>
 This feature was added in the version v1.0.9<br>
+<br>
+<br>
 
-# Plugin Metrics - bstats.org:
+# Item-Effecter: (v1.0.9-2)
+
+Usage: /itemeffecter
+You can now add effect to an item via GUI.
+Just put an item and a potion into the inventory and enjoy it! Also working in survival mode.
+1.8 is currently NOT supported, vote on our DC: [Hexle Discord](https://dc.hexle.at)
+<br>
+<br>
+
+# Plugin Metrics - bstats.org: (v1.0.9)
 
 With the version v1.0.9 we have included the api from bstats.org.<br>
 This allows us to get some stats from our plugin.<br>
