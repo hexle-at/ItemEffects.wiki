@@ -1,4 +1,4 @@
-Version 1.0-9-2 New Feature + 1.18.2 Support
+Version 1.0.9-2 New Feature + 1.18.2 Support
 > + 1.18.2 Support
 > + New Feature:
 > /itemeffecter
