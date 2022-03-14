@@ -1,3 +1,9 @@
+Version 1.0.9-3 Permissions
+> + Every command has its own permission! [WIKI](https://github.com/hexle-at/ItemEffects/wiki/Permissions)
+> + Some plugin messages have changed
+> -> We are currently working on multiple new features which were suggested by the community!
+
+
 Version 1.0.9-2 New Feature + 1.18.2 Support
 > + 1.18.2 Support
 > + New Feature:
