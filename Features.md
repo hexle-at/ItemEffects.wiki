@@ -46,3 +46,25 @@ Just put an item and a potion into the inventory and enjoy it! Also working in s
 With the version v1.0.9 we have included the api from bstats.org.<br>
 This allows us to get some stats from our plugin.<br>
 We appreciate it if you do not disable bstats! Thanks!<br>
+
+# ItemEffecter - Armor: (v1.1.0)
+
+You can edit and create armor with effects via a gui. <br>
+/itemeffecter armor<br>
+
+# Transfer Effects: (v1.1.0)
+
+You can transfer specified effects to a player or an entity you have hit.<br>
+You need a permission to transfer effects to a player and/or an entity.<br>
+/itemeffects transfer<br>
+
+# Effect Permissions: (v1.1.0)
+
+You can add permissions to an item, so the effects will be applied when the user has the respective permission.<br>
+Up to 10 permissions can be added, if the player has ANY of the specified permissions.<br>
+/itemeffects permission<br>
+
+# Item Rename: (v1.1.0)
+
+Edit the display name of an item: colorcodes, phrases and style are supported<br>
+/itemeffects rename<br>
