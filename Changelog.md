@@ -1,3 +1,9 @@
+Version 1.1.0 Features
+> + ItemEffecter Amor - Edit/Customize armor easily!
+> + Transfer Effects - Apply effects onto another player and/or an entity
+> + Rename Items - Change the displayname
+> + Effect Permissions - Only players with the permission will get the effects
+
 Version 1.0.9-3 Permissions
 > + Every command has its own permission! [WIKI](https://github.com/hexle-at/ItemEffects/wiki/Permissions)
 > + Some plugin messages have changed
