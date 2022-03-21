@@ -1,6 +1,6 @@
 ### The plugins config:
 
-## version: "1.0.9-3"
+## version: "1.1.0"
 Contains the current version from the config/plugin.
 ## noperm: "§4You don't have permission!"
 This message will be sent when the player does not have enaugh permissions.
@@ -30,10 +30,12 @@ Set the extra hearts to normal health when opening a chest, some users voted for
 If hidden effects are enabled (NBT)
 ## enable-mobs: false
 If mobs will get the effects too, when they pick up an item, with effects
-## itemeffecter: true
+## itemeffecter-item: true
 If the itemeffecter is enabled
 ## itemeffecter-settings: "choose"
 Wether the user can choose beetween hidden or visible effects or this is locked. If the itemeffecter is disabled, this has no effect.
+## itemeffecter-armor: true
+If the armor editor is enabled
 ## Effect-Translations:
 **Order of the language: ["en", "de", "fr", "ru", "tr"]**
 > CONFUSION: ["nausea","Übelkeit", "nausées", "ТОШНОТА",  "mide_bulantısı"]  
