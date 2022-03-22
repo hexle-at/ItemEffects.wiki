@@ -3,19 +3,19 @@
 ***
 ### [] <- required; <> <- optional
 * **help** - Shows the help message.
-* **add [EFFECT]** <amplifier> <hide>** - Adds the mentioned effect on the item, which you are currently holding in your hand. <br>
+* **add [EFFECT] \<amplifier> \<hide>** - Adds the mentioned effect on the item, which you are currently holding in your hand. <br>
 `[EFFECT] - A Potioneffect of minecraft.`<br>
 `<amplifier> - The amplifier of the Effect (1-255).`<br>
 `<hide> - If you want to hide the Effects.`<br>
-* **remove [ROW_ID] <hidden>** - Removes the effect, from the item you are currently holding. <br>
+* **remove [ROW_ID] \<hidden>** - Removes the effect, from the item you are currently holding. <br>
 `[ROW_ID] - The line of the Effect. (Starts with 1)`<br>
 `<hidden> - If the one to be removed is a hidden effect.`<br>
-* **clear <hidden>** - Removes all effects from the item. <br>
+* **clear \<hidden>** - Removes all effects from the item. <br>
 `<hidden> - Removes all hidden effects.`<br>
 * **store [NAME]** - Stores an item with the given name. _(v1.0.8-2)_ <br>
 `[NAME] - How you want to name the item.`<br>
 * **hiddenEffects** - Shows the hidden effects of an item. _(v1.0.9)_
-* **load [NAME] <PLAYER>** - Loads an item. _(v1.0.8-2)_ <br>
+* **load [NAME] \<PLAYER>** - Loads an item. _(v1.0.8-2)_ <br>
 `[NAME] - The name of the item, which should be loaded.`<br>
 `<PLAYER> - The player who will recieve the item (empty = the sender).`<br>
 * **list [PAGE]** - Lists the stored items. _(v1.0.8-2)_ <br>
