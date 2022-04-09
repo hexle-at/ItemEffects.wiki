@@ -1,4 +1,4 @@
-For every command there is a seperate permission. (since: v1.0.9-3) Last Update: (v1.1.0
+For every command there is a seperate permission. (since: v1.0.9-3) Last Update: (v1.1.0)
 
 `itemeffects.add` <br>
 `itemeffects.remove` <br>
