@@ -1,3 +1,7 @@
+Version 1.1.1 Bugfixes
+> + Bugfix: Effects on a pumpkin when on head will get removed now, if not worn anymore
+> + Bugfix: Middle-Click on an item with effects will not apply the effect
+
 Version 1.1.0 Features
 > + ItemEffecter Amor - Edit/Customize armor easily!
 > + Transfer Effects - Apply effects onto another player and/or an entity
