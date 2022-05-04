@@ -1,3 +1,8 @@
+Version 1.1.2 Bugfixes
+> + Console-Error-Spam fixed
+> + Subcommand error fixed
+> + Chest-Effect-Cheat fixed
+
 Version 1.1.1 Bugfixes
 > + Bugfix: Effects on a pumpkin when on head will get removed now, if not worn anymore
 > + Bugfix: Middle-Click on an item with effects will not apply the effect
