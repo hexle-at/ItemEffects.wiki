@@ -1,6 +1,6 @@
 ### The plugins config:
 
-## version: "1.1.2"
+## version: "1.1.3"
 Contains the current version from the config/plugin.
 ## noperm: "§4You don't have permission!"
 This message will be sent when the player does not have enaugh permissions.
@@ -70,6 +70,7 @@ If the armor editor is enabled
 > WATER_BREATHING: ["water_breathing", "Unterwasseratmung", "water_respiration", "ПОДВОДНОЕ_ДЫХАНИЕ", "su_nefesi"]  
 > WEAKNESS: ["weakness", "Schwäche", "faiblesse", "СЛАБОСТЬ", "zayıflık"]  
 > WITHER: ["wither", "Ausdörrung", "garrot", "ИССУЩЕНИЕ", "solmak"]  
+> DARKNESS: ["darkness", "Dunkelheit", "dark_nuit", "ТЬМА", "Karanlık"]
 
 <br>
 <br>
