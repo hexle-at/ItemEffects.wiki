@@ -1,3 +1,7 @@
+Version 1.1.3 1.19 Support
+> + New Effect: Darkness
+> + 1.19 Support
+
 Version 1.1.2 Bugfixes
 > + Console-Error-Spam fixed
 > + Subcommand error fixed
