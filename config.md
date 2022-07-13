@@ -1,6 +1,6 @@
 ### The plugins config:
 
-## version: "1.1.3"
+## version: "1.1.4"
 Contains the current version from the config/plugin.
 ## noperm: "§4You don't have permission!"
 This message will be sent when the player does not have enaugh permissions.
@@ -36,6 +36,8 @@ If the itemeffecter is enabled
 Wether the user can choose beetween hidden or visible effects or this is locked. If the itemeffecter is disabled, this has no effect.
 ## itemeffecter-armor: true
 If the armor editor is enabled
+## updateEffectsOnCommand: true
+If the plugin should check the effects when a command is executed - REMOVES EFFECTS WHEN YOU HOLD AN ITEM IN YOUR MAIN HAND, WHICH ARE NOT ADDED BY THE PLUGIN
 ## Effect-Translations:
 **Order of the language: ["en", "de", "fr", "ru", "tr"]**
 > CONFUSION: ["nausea","Übelkeit", "nausées", "ТОШНОТА",  "mide_bulantısı"]  
