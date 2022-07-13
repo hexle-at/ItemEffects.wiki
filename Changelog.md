@@ -1,3 +1,10 @@
+Version 1.1.4 Bugfixes
+> + Fixed two bugs with health boost and nausea
+> + Added one more option to the config: updateEffectsOnCommand
+> + Fixed an error for 1.8 when clicking in inventories
+> + Fixed an error in 1.19 when moving items using hotkeys
+> + Small performance improvements
+
 Version 1.1.3 1.19 Support
 > + New Effect: Darkness
 > + 1.19 Support
