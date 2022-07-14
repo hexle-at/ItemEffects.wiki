@@ -1,3 +1,8 @@
+Version 1.1.5 Quickfix
+> + Fixed a huge bug which shut down the server
+> + Updated the NBT-Library
+> + Added a description in the config
+
 Version 1.1.4 Bugfixes
 > + Fixed two bugs with health boost and nausea
 > + Added one more option to the config: updateEffectsOnCommand
