@@ -38,6 +38,10 @@ Wether the user can choose beetween hidden or visible effects or this is locked.
 If the armor editor is enabled
 ## updateEffectsOnCommand: true
 If the plugin should check the effects when a command is executed - REMOVES EFFECTS WHEN YOU HOLD AN ITEM IN YOUR MAIN HAND, WHICH ARE NOT ADDED BY THE PLUGIN
+## infinityOnlyOnActiveSlots: false
+If the soulbound effect is active when you have the item on an active slot (offhand, mainhand, armorslots) or in the whole inventory
+
+True: only in offhand, mainhand, armorslots | False: in every slot from your inventory
 ## Effect-Translations:
 **Order of the language: ["en", "de", "fr", "ru", "tr"]**
 > CONFUSION: ["nausea","Übelkeit", "nausées", "ТОШНОТА",  "mide_bulantısı"]  
@@ -73,6 +77,7 @@ If the plugin should check the effects when a command is executed - REMOVES EFFE
 > WEAKNESS: ["weakness", "Schwäche", "faiblesse", "СЛАБОСТЬ", "zayıflık"]  
 > WITHER: ["wither", "Ausdörrung", "garrot", "ИССУЩЕНИЕ", "solmak"]  
 > DARKNESS: ["darkness", "Dunkelheit", "dark_nuit", "ТЬМА", "Karanlık"]
+> SOULBOUND: ["soulbound", "Seelengebunden", "lié à l'âme", "душевный", "ruha bağlı"]
 
 <br>
 <br>
