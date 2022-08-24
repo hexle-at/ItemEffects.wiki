@@ -1,3 +1,12 @@
+Version 1.1.6 Features and Bugfixes
+> + Provided a better tabcompleter - more userfriendly
+> + Transfer effects are now working with bows
+> + Added new effect: soulbound (keep the item when you die)
+> + Added a missing compatibility with 1.19.2
+> + Improved performance when checking for effects on items
+> + Fixed three minor bugs
+> + Fixed an exception in 1.8
+
 Version 1.1.5 Quickfix
 > + Fixed a huge bug which shut down the server
 > + Updated the NBT-Library
