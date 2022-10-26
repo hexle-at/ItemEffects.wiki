@@ -68,3 +68,9 @@ Up to 10 permissions can be added, if the player has ANY of the specified permis
 
 Edit the display name of an item: colorcodes, phrases and style are supported<br>
 /itemeffects rename<br>
+
+# Executable Commands: (v1.2.0)
+
+Run commands on specific events - spawn entities, particles and lot of other things!<br>
+More info: [Executable Commands](https://github.com/hexle-at/ItemEffects/wiki/EXE_Commands)
+/itemeffecter cmd<br>
