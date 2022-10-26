@@ -37,7 +37,7 @@ You can now add effect to an item via GUI.
 Just put an item and a potion into the inventory and enjoy it! Also working in survival mode.
 1.8 is currently NOT supported, vote on our DC: [Hexle Discord](https://dc.hexle.at)
 <br>
-![ItemEffecter](https://hexle.at/development/hexle/wikiimages/ItemEffecter.PNG)
+![ItemEffecter](https://hexle.at/development/hexle/wikiimages/ItemEffecter.png)
 <br>
 <br>
 
