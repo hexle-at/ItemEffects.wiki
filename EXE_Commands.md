@@ -5,7 +5,8 @@ Here you find a detailed description about the feature that was added in v1.2.0!
 <br>
 
 ## General information:
-You can add as many cmd-references as you want to the config. It is also possible to add as much commands to a cmd-reference as you want. <br>
+You can add as many cmd-references as you want to the config. <br>
+It is also possible to add as many commands to a cmd-reference as you want. <br>
 Each item can have multiple cmd-references and for each cmd-reference its own events can activated.
 <br>
 <br>
