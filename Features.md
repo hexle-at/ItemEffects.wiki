@@ -72,5 +72,5 @@ Edit the display name of an item: colorcodes, phrases and style are supported<br
 # Executable Commands: (v1.2.0)
 
 Run commands on specific events - spawn entities, particles and lot of other things!<br>
-More info: [Executable Commands](https://github.com/hexle-at/ItemEffects/wiki/EXE_Commands)
+More info: [Executable Commands](https://github.com/hexle-at/ItemEffects/wiki/EXE_Commands)<br>
 /itemeffecter cmd<br>
