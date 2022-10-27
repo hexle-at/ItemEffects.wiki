@@ -64,7 +64,8 @@ Here you see a list of all available events:
 >IN_INVENTORY("N"),<br>
 >ITEM_BREAK("O"),<br>
 >BLOCK_BREAK("P"),<br>
->BLOCK_PLACE("Q");<br>
+>BLOCK_PLACE("Q"),<br>
+>PROJECTILE_HIT("R"); (not in 1.8,1.9,1.10);
 
 > Probably you don't want to use this list - so just leave the regex parameter in the command empty and look what is happening! <br>
 > In the inventory which is now open you can select the events which you would like to use for this command on the item. <br>
