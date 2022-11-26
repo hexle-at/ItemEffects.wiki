@@ -61,7 +61,6 @@ Here you see a list of all available events:
 >HOLDING_OFFHAND("K"), (not in 1.8)<br>
 >HOLDING_MAINHAND("L"),<br>
 >WEARING_ARMOR("M"),<br>
->IN_INVENTORY("N"),<br>
 >ITEM_BREAK("O"),<br>
 >BLOCK_BREAK("P"),<br>
 >BLOCK_PLACE("Q"),<br>
