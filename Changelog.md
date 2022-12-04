@@ -1,3 +1,10 @@
+Version 1.2.0 Features, Bugfixes, Performance
+> + Added a new feature which allows to create a snow path behind a player [More Info - WIKI](https://github.com/hexle-at/ItemEffects/wiki/Features#snow-trail-v120)
+> + Fixed a bug regarding soulbound uses
+> + Improved the NBT Handler a little bit
+> + Providing a new feature which is in testing state and available for specific servers
+> + More functionality for lower versions (<1.12)
+
 Version 1.1.6 Features and Bugfixes
 > + Provided a better tabcompleter - more userfriendly
 > + Transfer effects are now working with bows
