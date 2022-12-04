@@ -40,6 +40,14 @@ If the armor editor is enabled
 If the plugin should check the effects when a command is executed - REMOVES EFFECTS WHEN YOU HOLD AN ITEM IN YOUR MAIN HAND, WHICH ARE NOT ADDED BY THE PLUGIN
 ## infinityOnlyOnActiveSlots: false
 If the soulbound effect is active when you have the item on an active slot (offhand, mainhand, armorslots) or in the whole inventory
+## saveEntitySpawn: true
+If the plugin should spawn the entity when there is air on top of the block
+## snowEffectOnBootsOnly: true
+If the plugin should check the boots only when creating a snow path behind the player
+## removeSnowAfterSeconds: 15
+How long the snow should stay on the ground in seconds; 0 or -1 to disable the despawn of the snow
+## spawnSnowGolemOnDeathOnChristmas: false
+If snow golems should be spawned on the 23/24/25 of December when a player dies
 
 True: only in offhand, mainhand, armorslots | False: in every slot from your inventory
 ## Effect-Translations:
