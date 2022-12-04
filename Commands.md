@@ -22,7 +22,7 @@
 `[PAGE] - The page which is shown, if there are more than 10 items.`<br>
 * **delete [NAME]** - Deletes a stored item. _(v1.0.8-2)_ <br>
 `[NAME] - The name of the item which should be deleted.`<br>
-* **info** - Shows the plugin info + version. _(v1.0.8-2)_ 
+* **info** - Shows the plugin info + version. _(v1.0.8-2)_ <br>
 * **permission** - Manage permissions of the item. _(v1.1.0)_ <br>
 ` add [PERMISSION] - Add a permission to the item in your hand. Only users with the permission will get the effects.`<br>
 ` clear - Removes all permissions from the item in your hand`<br>
@@ -32,6 +32,7 @@
 ` [AMPLIFIER] - Which amplifier the effect should have (1-255).`<br>
 ` [DURATION] - How long the enemy has the effect (in seconds).`<br>
 ` [TIMES_USE] - How often the effects get transferred (empty for infinite)`<br>
+* **activateSnowTrail** - Enables the snowtrail effect on an item _(v1.2.0)_ <br>
 
 # /itemeffecter ... _(v1.0.9-2)_
 > You can add effects to an item via GUI (just run itemeffecter to apply an effect to any item)
