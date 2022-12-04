@@ -16,6 +16,7 @@ More info: [config.yml](https://github.com/hexle-at/ItemEffects/wiki/config)
 
 This feature was added in the version v1.0.8-2<br>
 You are able to store custom items and load them via a command to any player:<br>
+`/itemeffects store [NAME]`<br>
 `/itemeffects load [NAME] [PLAYER]`<br>
 This is very useful if you have a shop plugin and want to sell prepared items.<br>
 Nearly all shop plugins are able to execute a command when something is bought.
@@ -69,7 +70,13 @@ Up to 10 permissions can be added, if the player has ANY of the specified permis
 Edit the display name of an item: colorcodes, phrases and style are supported<br>
 /itemeffects rename<br>
 
-# Executable Commands: (v1.2.0)
+# Snow Trail: (v1.2.0)
+
+Create a snow path behind a player:<br>
+Command: `/itemeffects activateSnowTrail`<br>
+You can then use the store/load function, to give the items to the players on your server!<br>
+
+# Executable Commands: (v1.2.0 SPECIFIC SERVERS ONLY)
 
 Run commands on specific events - spawn entities, particles and lot of other things!<br>
 More info: [Executable Commands](https://github.com/hexle-at/ItemEffects/wiki/EXE_Commands)<br>
