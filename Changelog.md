@@ -1,3 +1,9 @@
+Version 1.2.1 Bugfixes, Patches
+> + Added compatibility for 1.19.3
+> + Updated the NBT-Library
+> + Fixed bugs regarding transfer effects
+> + Some minor patches regarding the command handling
+
 Version 1.2.0 Features, Bugfixes, Performance
 > + Added a new feature which allows to create a snow path behind a player [More Info - WIKI](https://github.com/hexle-at/ItemEffects/wiki/Features#snow-trail-v120)
 > + Fixed a bug regarding soulbound uses
