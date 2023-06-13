@@ -1,6 +1,6 @@
 ### The plugins config:
 
-## version: "1.2.1"
+## version: "1.2.2"
 Contains the current version from the config/plugin.
 ## noperm: "§4You don't have permission!"
 This message will be sent when the player does not have enaugh permissions.
