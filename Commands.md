@@ -33,6 +33,7 @@
 ` [DURATION] - How long the enemy has the effect (in seconds).`<br>
 ` [TIMES_USE] - How often the effects get transferred (empty for infinite)`<br>
 * **activateSnowTrail** - Enables the snowtrail effect on an item _(v1.2.0)_ <br>
+* **modify [EFFECT] [AMPLIFIER]** - Modifies hidden effects - So you can edit the items more easily _(v1.2.2)_ <br>
 
 # /itemeffecter ... _(v1.0.9-2)_
 > You can add effects to an item via GUI (just run itemeffecter to apply an effect to any item)
