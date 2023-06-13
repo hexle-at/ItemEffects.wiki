@@ -48,6 +48,8 @@ If the plugin should check the boots only when creating a snow path behind the p
 How long the snow should stay on the ground in seconds; 0 or -1 to disable the despawn of the snow
 ## spawnSnowGolemOnDeathOnChristmas: false
 If snow golems should be spawned on the 23/24/25 of December when a player dies
+## storeSystemMessages: true
+If the storage system should send additional messages to players or not
 
 True: only in offhand, mainhand, armorslots | False: in every slot from your inventory
 ## Effect-Translations:
