@@ -81,3 +81,7 @@ You can then use the store/load function, to give the items to the players on yo
 Run commands on specific events - spawn entities, particles and lot of other things!<br>
 More info: [Executable Commands](https://github.com/hexle-at/ItemEffects/wiki/EXE_Commands)<br>
 /itemeffecter cmd<br>
+
+# Disable Storage Messages: (v1.2.2)
+
+You can disable some messages from the storage system via the config => storeSystemMessages: false
