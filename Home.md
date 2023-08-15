@@ -15,7 +15,7 @@ It can be downloaded here: [Spigot ItemEffects](https://www.spigotmc.org/resourc
 * [Changelog](https://github.com/hexle-at/ItemEffects/wiki/changelog)
 
 <br>
-VERSION: 1.2.2
+VERSION: 1.2.3
 <br>
 <br>
 
