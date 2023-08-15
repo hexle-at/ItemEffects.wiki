@@ -1,3 +1,10 @@
+Version 1.2.3 Bugfixes and Improvements
+> + Added compatibility for 1.20.X
+> + Updated the NBT-Library
+> + Fixed a bug regarding itemframes
+> + Added a new subcommand: /itemeffects modify POTION AMPLIFIER
+> + Added the possibilty to disable the message from the storage system
+
 Version 1.2.2 Bugfixes, Features
 > + Added compatibility for 1.20
 > + Updated the NBT-Library
