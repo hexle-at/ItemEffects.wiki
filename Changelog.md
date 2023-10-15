@@ -1,3 +1,8 @@
+Version 1.2.4 Bugfix and Feature
+> + Updated NBT-API library
+> + Bugfix regarding effects in 1.20.2
+> + Feature for survival servers: removeAllEffectsOnLeave true/false
+
 Version 1.2.3 Bugfixes and Improvements
 > + Added compatibility for 1.20.X
 > + Updated the NBT-Library
