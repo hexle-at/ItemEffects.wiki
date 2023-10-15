@@ -50,6 +50,8 @@ How long the snow should stay on the ground in seconds; 0 or -1 to disable the d
 If snow golems should be spawned on the 23/24/25 of December when a player dies
 ## storeSystemMessages: true
 If the storage system should send additional messages to players or not
+## removeAllEffectsOnLeave: true
+If the plugin should remove all effects when a player leaves the server - you might DISABLE this for survival servers
 
 True: only in offhand, mainhand, armorslots | False: in every slot from your inventory
 ## Effect-Translations:
