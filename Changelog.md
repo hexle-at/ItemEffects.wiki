@@ -1,3 +1,8 @@
+Version 1.2.5 Version support
+> + Updated NBT-API library
+> + Provided 1.20.4 support
+> + Resolved bugfixes regarding 1.20.4
+
 Version 1.2.4 Bugfix and Feature
 > + Updated NBT-API library
 > + Bugfix regarding effects in 1.20.2
