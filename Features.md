@@ -85,3 +85,7 @@ More info: [Executable Commands](https://github.com/hexle-at/ItemEffects/wiki/EX
 # Disable Storage Messages: (v1.2.2)
 
 You can disable some messages from the storage system via the config => storeSystemMessages: false
+
+# Beautiful Potion Time Durations: (v1.2.6)
+
+You can enable beautiful time durations for the effects, it required a little bit more server resources => useBeautifulTimeDurations: true
