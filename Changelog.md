@@ -1,3 +1,10 @@
+Version 1.2.6 Features and Bugfixes
+> + Swichting armor pieces with right click is now working
+> + Darkness effect problems
+> + Effects removed when the armor breaks
+> + Beautiful potion effect duration -> new option in config.yml
+> + Icon Visibility for 1.8.8+ and some minor bugs in 1.8.8
+
 Version 1.2.5 Version support
 > + Updated NBT-API library
 > + Provided 1.20.4 support
