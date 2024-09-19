@@ -89,3 +89,7 @@ You can disable some messages from the storage system via the config => storeSys
 # Beautiful Potion Time Durations: (v1.2.6)
 
 You can enable beautiful time durations for the effects, it required a little bit more server resources => useBeautifulTimeDurations: true
+
+# WorldGuard Region Extension: (v1.2.7)
+
+Transfer effects can now be disabled when a player is in a non pvp region defined by WorldGuard.
