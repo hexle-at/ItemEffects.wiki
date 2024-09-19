@@ -52,6 +52,8 @@ If snow golems should be spawned on the 23/24/25 of December when a player dies
 If the storage system should send additional messages to players or not
 ## removeAllEffectsOnLeave: true
 If the plugin should remove all effects when a player leaves the server - you might DISABLE this for survival servers
+## ignoreWorldGuardRegions: false
+If WorldGuard regions should be ignored and the effects (like transfer) work everywhere.
 
 True: only in offhand, mainhand, armorslots | False: in every slot from your inventory
 ## Effect-Translations:
