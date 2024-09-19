@@ -1,3 +1,13 @@
+Version 1.2.7 Features, Versionsupport, Bugfixes
+> + Added Worldguard extension for transfer effects in regions (pvp on/off)
+> + 1.21 support
+> + Minor improvements:
+> > - event loggers
+> > - bugfixes
+> > - armor swap issue
+> > - pick up bug
+> > - infinite effect issue
+
 Version 1.2.6 Features and Bugfixes
 > + Swichting armor pieces with right click is now working
 > + Darkness effect problems
