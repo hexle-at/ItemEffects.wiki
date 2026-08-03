@@ -1,3 +1,19 @@
+Version 1.3.0 Versionsupport, Bugfixes
+> + Minecraft 26.x support (new year-based version numbering)
+> + Future Minecraft versions are now supported automatically instead of being rejected
+> + Fixed version detection on 1.20.5+ (Netherite armor, gold armor and the effect GUI were broken)
+> + All effects are now available (infested, oozing, weaving, wind_charged - new effects are detected automatically)
+> + Minor improvements:
+> > * larger effect selection GUI (6 rows)
+> > * permissions are now registered correctly
+> > * correct startup message instead of the contradicting "compatible / not compatible" lines
+> > * removed the recentTps error on startup
+> > * experimentalVersions option works again
+> > * selecting effects in the GUI works again on 1.20.5+
+> > * effect icons no longer cause errors on 1.9 - 1.12
+> > * config upgrade no longer resets the WorldGuard, soulbound and snow settings
+
+
 Version 1.2.7 Features, Versionsupport, Bugfixes
 > + Added Worldguard extension for transfer effects in regions (pvp on/off)
 > + 1.21 support
